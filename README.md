@@ -36,7 +36,7 @@ Built as my Practical Assessment Task (PAT) for 2025.
 ## Project structure
 
 ```
-pat-inventory-system/
+Inventory-system/
 ├── src/pat/
 │   ├── LoginScreen.java            # Entry point
 │   ├── SignUpScreen.java
